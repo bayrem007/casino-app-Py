@@ -1,0 +1,15 @@
+{
+  "bayrem007": {
+    "name_user": "bayrem007",
+    "premiere_visite": false,
+    "nb_parties": 1,
+    "level_max": 1,
+    "gain_max": 0.0,
+    "mise_max": 3.0,
+    "mise_total": 3.0,
+    "nb_mises": 1,
+    "nb_victoires": 1,
+    "nb_premier_coup": 0,
+    "coups_total_victoire": 3
+  }
+}
